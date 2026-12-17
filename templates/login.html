@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Вхід</title>
+</head>
+<body>
+    <h1>Форма Логіну</h1>
+    <form method="post">
+        <label for="username">Логін:</label><br>
+        <input type="text" id="username" name="username" required><br><br>
+
+        <label for="password">Пароль:</label><br>
+        <input type="password" id="password" name="password" required><br><br>
+
+        <button type="submit">Логін</button>
+    </form>
+    <br>
+    <a href="{{ url_for('register') }}">Немає акаунту? Зареєструватися</a> |
+    <a href="{{ url_for('index') }}">На головну</a>
+</body>
+</html>

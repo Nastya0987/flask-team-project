@@ -33,7 +33,7 @@ def init_db():
         db.commit()
 
 
-init_db()
+#init_db()
 
 @app.before_request
 def load_logged_in_user():
