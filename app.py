@@ -34,6 +34,10 @@ def init_db():
 
 init_db()
 
+# Перевірка поточного користувача перед кожним запитом
+@app.before_request
+def load_logged_in_user():
+
 @app.before_request
 def load_logged_in_user():
     user_id = session.get('user_id')
