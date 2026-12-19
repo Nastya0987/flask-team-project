@@ -1,18 +1,18 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="uk">
-<head>
-    <meta charset="UTF-8">
-    <title>Головна</title>
-</head>
-<body>
-    <h1>Вітаємо на Flask-сервері!</h1>
-
-    {% if g.user %}
-        <p>Ви увійшли як <b>{{ g.user['username'] }}</b>.</p>
-        <a href="{{ url_for('logout') }}">Вийти</a>
-    {% else %}
-        <a href="{{ url_for('register') }}">Реєстрація</a> |
-        <a href="{{ url_for('login') }}">Вхід</a>
-    {% endif %}
-</body>
+  <head>
+    <meta charset="UTF-8" />
+    <title>Головна сторінка</title>
+    <link
+      rel="stylesheet"
+      href="{{ url_for('static',
+filename='style.css') }}"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Мій пет проект на Flask!</h1>
+      <p><a href="/login">Увійти</a> | <a href="/register">Реєстрація</a></p>
+    </div>
+  </body>
 </html>
