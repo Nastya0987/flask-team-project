@@ -38,9 +38,6 @@ def init_db():
 # Перевірка поточного користувача перед кожним запитом
 @app.before_request
 def load_logged_in_user():
-
-@app.before_request
-def load_logged_in_user():
     user_id = session.get('user_id')
     if user_id is None:
         g.user = None
@@ -94,3 +91,5 @@ def login():
 def logout():
     session.clear()
     return redirect(url_for('index'))
+if __name__ == '__main__':
+    app.run(debug=True)
